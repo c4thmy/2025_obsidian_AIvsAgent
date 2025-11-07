@@ -1,0 +1,41 @@
+# Obsidian配置(包含个人设置)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/
+.obsidian/themes/
+
+# 敏感目录 - 严禁提交
+bos/
+tsos/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# 环境变量文件
+.env
+.env.local
+*.key
+
+# Node.js相关
+node_modules/
+package-lock.json
+yarn.lock
+
+# 日志文件
+*.log
+logs/
+
+# 图片资源(可选,根据需要调整)
+# *.png
+# *.jpg
+# *.jpeg
